@@ -8,3 +8,4 @@
 * 8조 **윤여록**/홍성준  [조별 정리 Wiki](https://github.com/bran-donstark/Cpp_programming-2025_1/wiki)
 * 9조 **이지성**/조성준/박선우  [조별 정리 Wiki](https://github.com/C-group9/cpp/wiki/)
 * 10조 **조민기**/신재윤/장지현  [조별 정리 Wiki](https://github.com/budoli/cpp-10/wiki)
+* 13조 이민준/서현우/박이솔 [조별 정리 Wiki](https://github.com/MJ050311/C-13-/wiki/)
