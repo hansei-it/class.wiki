@@ -1,6 +1,4 @@
 ## 2025년 1학기 C++프로그램 조별 스터디 정리
-## 2025년 1학기 C++프로그램 조별 스터디 정리
-## 2025년 1학기 C++프로그램 조별 스터디 정리
 * 1조 [조별 정리 Wiki](https://github.com/MJ050311/C-13-/wiki/) - **김민준**/송정민/손도희/오현수  
 * 2조 [조별 정리 Wiki](https://github.com/2025CPPGroup2/Task/wiki) - **신민서**/이재인  
 * 4조 [조별 정리 Wiki](https://github.com/cppTeam4/2025_cpp_Team4/wiki/) - **김성민**/이유진/박태석/강민혁/정재열  
