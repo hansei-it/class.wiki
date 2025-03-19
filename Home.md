@@ -1,0 +1,10 @@
+## 2025년 1학기 C++프로그램 조별 구성
+* 1조 **김민준**/송정민/손도희/오현수  [조별 정리 Wiki](https://github.com/MJ050311/C-13-/wiki/)
+* 2조 **신민서**/이재인  [조별 정리 Wiki](https://github.com/2025CPPGroup2/Task/wiki)
+* 4조 **김성민**/이유진/박태석/강민혁/정재열  [조별 정리 Wiki](https://github.com/cppTeam4/2025_cpp_Team4/wiki/)
+* 5조 **김유빈**/강해성 [조별 정리 Wiki](https://github.com/yubiine/25-1_c/wiki/)
+* 6조 **주민진**/권나은/최운형 [조별 정리 Wiki](https://github.com/duno1012/Unkown/wiki/)
+* 7조 **조상현**/유민균/홍주희/김현정/김예람 [조별 정리 Wiki](https://github.com/csh6779/cpp_programing_7team/wiki/)
+* 8조 **윤여록**/홍성준  [조별 정리 Wiki](https://github.com/bran-donstark/Cpp_programming-2025_1/wiki)
+* 9조 **이지성**/조성준/박선우  [조별 정리 Wiki](https://github.com/C-group9/cpp/wiki/)
+* 10조 **조민기**/신재윤/장지현  [조별 정리 Wiki](https://github.com/budoli/cpp-10/wiki)
