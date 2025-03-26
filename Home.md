@@ -21,8 +21,8 @@
 * 7조 [조별 정리 Wiki](https://github.com/tnqls653/7c/wiki/) **단비**/안희주/김세아/박선호/이우림/이수빈
 * 8조 [조별 정리 Wiki](https://github.com/budoli/8C/wiki) **조민기**/김래현/김준영/서주연
 * 9조 [조별 정리 Wiki](https://github.com/hanseiprogram9/ex250317_second/wiki) **김현민**/김은채/이수호/전준형/ 김진희
-* 10조 [조별 정리 Wiki]() **장유빈**/조민승
-* 11조 [조별 정리 Wiki]() **심태형**/권정호
+* 10조 [조별 정리 Wiki] **장유빈**/조민승
+* 11조 [조별 정리 Wiki] **심태형**/권정호
 * 12조 [조별 정리 Wiki](https://github.com/hyaeyeon/2025_C12/wiki) **정예림**/김혜연/정소영/지희수
 
 ## 2025년 1학기 프로그래밍기초 2분반 조별 스터디 정리
