@@ -12,18 +12,18 @@
 * 13조 [조별 정리 Wiki](https://github.com/MJ050311/C-13-/wiki/) - **이민준**/서현우/박이솔 
 
 ## 2025년 1학기 프로그래밍기초 1분반 조별 스터디 정리
-* 1조 [조별 정리 Wiki] **김재훈**/백승재/최재용/신현수
-* 2조 [조별 정리 Wiki] **김수찬**/박준성/김정만/이준혁/김성태
-* 3조 [조별 정리 Wiki] **지유찬**/김현진
-* 4조 [조별 정리 Wiki] **박헌휘**/최현준/최성현/한규진/홍한세
-* 5조 [조별 정리 Wiki] **김아영**/이은/고은혜/이윤주
-* 6조 [조별 정리 Wiki] **손희창**/가연우/김휘성/ 김진석/박재원
-* 7조 [조별 정리 Wiki] **단비**/안희주/김세아/박선호/이우림/이수빈
-* 8조 [조별 정리 Wiki] **조민기**/김래현/김준영/서주연
-* 9조 [조별 정리 Wiki] **김현민**/김은채/이수호/전준형/ 김진희
-* 10조 [조별 정리 Wiki] **장유빈**/조민승
-* 11조 [조별 정리 Wiki] **심태형**/권정호
-* 12조 [조별 정리 Wiki] **정예림**/김혜연/정소영/지희수
+* 1조 [조별 정리 Wiki](https://github.com/jaeyong-choi1234/progamming-team-1/wiki) **김재훈**/백승재/최재용/신현수
+* 2조 [조별 정리 Wiki](https://github.com/seongtae84/C-programming/wiki) **김수찬**/박준성/김정만/이준혁/김성태
+* 3조 [조별 정리 Wiki](https://github.com/wldbcks/3-/wiki) **지유찬**/김현진
+* 4조 [조별 정리 Wiki](https://github.com/chuawj/-4-/wiki) **박헌휘**/최현준/최성현/한규진/홍한세
+* 5조 [조별 정리 Wiki](https://github.com/DKDUD123/5team/wiki) **김아영**/이은/고은혜/이윤주
+* 6조 [조별 정리 Wiki](https://github.com/hansei-c-program-team-6/2025_Subjects/wiki) **손희창**/가연우/김휘성/ 김진석/박재원
+* 7조 [조별 정리 Wiki](https://github.com/tnqls653/7c/wiki/) **단비**/안희주/김세아/박선호/이우림/이수빈
+* 8조 [조별 정리 Wiki](https://github.com/budoli/8C/wiki) **조민기**/김래현/김준영/서주연
+* 9조 [조별 정리 Wiki](https://github.com/hanseiprogram9/ex250317_second/wiki) **김현민**/김은채/이수호/전준형/ 김진희
+* 10조 [조별 정리 Wiki]() **장유빈**/조민승
+* 11조 [조별 정리 Wiki]() **심태형**/권정호
+* 12조 [조별 정리 Wiki](https://github.com/hyaeyeon/2025_C12/wiki) **정예림**/김혜연/정소영/지희수
 
 ## 2025년 1학기 프로그래밍기초 2분반 조별 스터디 정리
 * 1조 [조별 정리 Wiki] **박이솔**/이지연
