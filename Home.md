@@ -26,16 +26,16 @@
 * 12조 [조별 정리 Wiki](https://github.com/hyaeyeon/2025_C12/wiki) **정예림**/김혜연/정소영/지희수
 
 ## 2025년 1학기 프로그래밍기초 2분반 조별 스터디 정리
-* 1조 [조별 정리 Wiki] **박이솔**/이지연
-* 2조 [조별 정리 Wiki] **채유빈**/황혜원
-* 3조 [조별 정리 Wiki] **이경훈**/한성태
-* 4조 [조별 정리 Wiki] **백세희**/김동찬/박준환/오지민/장경태/ 한영균
-* 5조 [조별 정리 Wiki] **박준영**/임혜민/황서연/정인성/김성훈
-* 6조 [조별 정리 Wiki] **이지호**/임지원/이지원/이서연/신혜빈 
-* 7조 [조별 정리 Wiki] **이은정**/정지유/이지연/양지우/조민주
-* 8조 [조별 정리 Wiki] **이혜원**/최이설/이시현/고령경
-* 9조 [조별 정리 Wiki] **김세헌**/김진호/정하영
-* 10조 [조별 정리 Wiki] **허윤호**/이다윤/정지수/김예은
-* 11조 [조별 정리 Wiki] **이정혁**/김서찬/김승현/여은혁/이정운/조강빈
+* 1조 [조별 정리 Wiki](https://github.com/Bandiyesol/2025-C-1/wiki) **박이솔**/이지연
+* 2조 [조별 정리 Wiki](https://github.com/KoLong37/Hansei_C_2Team/wiki) **채유빈**/황혜원
+* 3조 [조별 정리 Wiki](https://github.com/aksrud/3kingOfGod/wiki) **이경훈**/한성태
+* 4조 [조별 정리 Wiki](https://github.com/carrotbyroot77/COP_4_ex250310_second-/wiki) **백세희**/김동찬/박준환/오지민/장경태/ 한영균
+* 5조 [조별 정리 Wiki](https://github.com/THT-SH/25C-/wiki) **박준영**/임혜민/황서연/정인성/김성훈
+* 6조 [조별 정리 Wiki](https://github.com/New-Organization-for-C/Team-project-for-C/wiki) **이지호**/임지원/이지원/이서연/신혜빈 
+* 7조 [조별 정리 Wiki](https://github.com/programingseven/-7-/wiki) **이은정**/정지유/이지연/양지우/조민주
+* 8조 [조별 정리 Wiki](https://github.com/yiseol/8_Grope/wiki) **이혜원**/최이설/이시현/고령경
+* 9조 [조별 정리 Wiki](https://github.com/Hydrong/-9-/wiki) **김세헌**/김진호/정하영
+* 10조 [조별 정리 Wiki](https://github.com/Donghwanteam/es250319/wiki) **허윤호**/이다윤/정지수/김예은
+* 11조 [조별 정리 Wiki](https://github.com/hanseiCprogramming11/Assignment/wiki) **이정혁**/김서찬/김승현/여은혁/이정운/조강빈
 * 12조  [조별 정리 Wiki] **양주원**/김도윤/노현준
 
