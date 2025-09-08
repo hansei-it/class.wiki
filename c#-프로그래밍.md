@@ -1,4 +1,18 @@
-## 2장 기본 문법
+## 1. 프로그램 기본 구조
+```c#
+namespace MyNamespace
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Hello!");
+        }
+    }
+}
+```
+ 
+## 2. 기본 문법
 
 ### 01 기본 용어
 - **프로그램 구조**: `namespace` → `class` → `Main` 진입점.
@@ -178,7 +192,7 @@ checked
 
 ---
 
-## 3장 제어문 1/2
+## 3. 제어문 1/2
 
 ### 01 if 조건문
 - **조건은 bool**: 비교/논리 연산 결과가 `true/false`여야 함.
@@ -321,7 +335,7 @@ else
 
 ---
 
-## 4장 제어문 2/2
+## 4. 제어문 2/2
 
 ### 01 반복문과 배열
 - **배열 순회 기본**: 인덱스 `0 ~ Length-1` 범위만 접근.
